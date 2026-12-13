@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <script type="module" src="./index.js"></script>
+  </head>
+  <body>
+    <h1>Todo List</h1>
+    <button id="add-project">+ Project</button>
+    <div id="projects"></div>
+
+    <dialog id="project-dialog">
+      <form method="dialog">
+        <label>Name <input name="name" required /></label>
+        <button value="save">Save</button>
+        <button value="cancel" formnovalidate>Cancel</button>
+      </form>
+    </dialog>
+
+    <dialog id="todo-dialog">
+      <form method="dialog">
+        <label>Title <input name="title" required /></label>
+        <label>Due date <input name="dueDate" type="date" /></label>
+        <label>Description <textarea name="description"></textarea></label>
+        <label>Priority
+          <select name="priority">
+            <option>low</option>
+            <option>medium</option>
+            <option>high</option>
+          </select>
+        </label>
+        <button value="save">Save</button>
+        <button value="cancel" formnovalidate>Cancel</button>
+      </form>
+    </dialog>
+  </body>
+</html>
