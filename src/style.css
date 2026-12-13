@@ -37,7 +37,7 @@ li:has(input:checked) span {
   color: gray;
 }
 
-.priority-low    { border-left: 4px solid seagreen; }
+.priority-low    { border-left: 4px solid rgb(221, 255, 0); }
 .priority-medium { border-left: 4px solid goldenrod; }
 .priority-high   { border-left: 4px solid firebrick; }
 
